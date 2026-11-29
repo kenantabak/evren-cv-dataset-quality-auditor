@@ -1,5 +1,7 @@
 # EVREN CV Dataset Quality Auditor (`evren-cv-dataset-quality-auditor`)
 
+[![CI](https://github.com/kenantabak/evren-cv-dataset-quality-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/kenantabak/evren-cv-dataset-quality-auditor/actions/workflows/ci.yml)
+
 Production data-engineering toolkit used to audit, sanitize, and maintain **416 Grade-A open Turkish Computer Vision datasets (3.452.599 images · 32.429.687 annotations)** and **207 PRODUCTION multi-architecture (YOLO, DETR) models** on [EVREN (`evren.ssyz.org.tr`)](https://evren.ssyz.org.tr/users/u19979974710e) and [Hugging Face (`huggingface.co/kenantabak`)](https://huggingface.co/kenantabak).
 
 ## Key Engineering Features
@@ -20,4 +22,4 @@ evren-audit --labeled-ratio 1.0 --unique-ratio 1.0 --valid-box-ratio 0.99
 ## Links
 
 - **EVREN Profile:** [Kenan Tabak (`@u19979974710e`)](https://evren.ssyz.org.tr/users/u19979974710e)
-- **Hugging Face Hub (19 Models · 10 Dataset Suites · 4 Spaces):** [huggingface.co/kenantabak](https://huggingface.co/kenantabak)
+- **Hugging Face Hub (29+ Models · 19+ Datasets · 4 Spaces):** [huggingface.co/kenantabak](https://huggingface.co/kenantabak)
