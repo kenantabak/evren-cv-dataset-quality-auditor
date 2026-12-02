@@ -1,6 +1,6 @@
 # EVREN CV Dataset Quality Auditor (`evren-cv-dataset-quality-auditor`)
 
-Production data-engineering toolkit used to audit, sanitize, and maintain **455 Grade-A open Turkish Computer Vision datasets (3.722.334 images · 34.259.375 annotations)** and **270 PRODUCTION multi-architecture (YOLO, DETR) models** on [EVREN (`evren.ssyz.org.tr`)](https://evren.ssyz.org.tr/users/u19979974710e) and [Hugging Face (`huggingface.co/kenantabak`)](https://huggingface.co/kenantabak).
+Production data-engineering toolkit used to audit, sanitize, and maintain **455 Grade-A open Turkish Computer Vision datasets (3.733.422 images · 34.339.609 annotations)** and **270 PRODUCTION multi-architecture (YOLO, DETR) models** on [EVREN (`evren.ssyz.org.tr`)](https://evren.ssyz.org.tr/users/u19979974710e) and [Hugging Face (`huggingface.co/kenantabak`)](https://huggingface.co/kenantabak).
 
 ## Key Engineering Features
 
